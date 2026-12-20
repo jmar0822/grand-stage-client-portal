@@ -682,3 +682,108 @@ hr, .divider, .separator {
     #061A40 0%, #8798B0 22%, #FFFFFF 40%,
     #00CFFF 50%, #FFFFFF 60%, #8798B0 78%, #061A40 100%) !important;
 }
+
+
+/* =====================================================================
+   GRAND STAGE — PAYMENT BUTTON CHROME MATCH
+   Match payment / Pay Now / Checkout actions to the Instant Quote buttons.
+   Keep text white and use a silver edge with the blue-cyan chrome gradient.
+   ===================================================================== */
+
+button[id*="pay" i],
+button[class*="pay" i],
+button[name*="pay" i],
+input[type="submit"][id*="pay" i],
+input[type="submit"][class*="pay" i],
+input[type="submit"][name*="pay" i],
+input[type="button"][id*="pay" i],
+input[type="button"][class*="pay" i],
+input[type="submit"][value*="pay" i],
+input[type="button"][value*="pay" i],
+a[id*="pay" i],
+a[class*="pay" i],
+a[href*="checkout" i],
+button[id*="checkout" i],
+button[class*="checkout" i],
+button[name*="checkout" i],
+input[type="submit"][id*="checkout" i],
+input[type="submit"][class*="checkout" i],
+input[type="submit"][value*="checkout" i],
+.payment-button,
+.pay-button,
+.pay-now,
+.payment-submit,
+.checkout-button,
+.checkout-submit,
+#payment-button,
+#pay-button,
+#payNow,
+#pay-now,
+#checkout-button,
+#checkout {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  background:
+    linear-gradient(
+      180deg,
+      #FFFFFF 0%,
+      #A9C5E9 5%,
+      #1678FF 24%,
+      #00CFFF 48%,
+      #0878F4 57%,
+      #0B2D6B 85%,
+      #04122E 100%
+    ) !important;
+  border: 2px solid #E4F0FF !important;
+  border-radius: 7px !important;
+  font-weight: 700 !important;
+  text-shadow: 0 1px 3px rgba(0,18,55,.85) !important;
+  box-shadow:
+    inset 0 2px 3px rgba(255,255,255,.82),
+    inset 0 -2px 3px rgba(0,0,0,.28),
+    0 0 12px rgba(0,107,255,.48),
+    0 4px 8px rgba(4,24,61,.24) !important;
+}
+
+button[id*="pay" i]:hover,
+button[class*="pay" i]:hover,
+button[name*="pay" i]:hover,
+input[type="submit"][id*="pay" i]:hover,
+input[type="submit"][class*="pay" i]:hover,
+input[type="submit"][value*="pay" i]:hover,
+a[class*="pay" i]:hover,
+a[href*="checkout" i]:hover,
+.payment-button:hover,
+.pay-button:hover,
+.pay-now:hover,
+.payment-submit:hover,
+.checkout-button:hover,
+.checkout-submit:hover,
+#payment-button:hover,
+#pay-button:hover,
+#payNow:hover,
+#pay-now:hover,
+#checkout-button:hover,
+#checkout:hover {
+  color: #FFFFFF !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+  filter: brightness(1.13) saturate(1.08) !important;
+  box-shadow:
+    inset 0 2px 4px rgba(255,255,255,.9),
+    0 0 17px rgba(0,207,255,.65),
+    0 4px 9px rgba(4,24,61,.28) !important;
+}
+
+/* Payment button text and icons inherit white */
+button[id*="pay" i] *,
+button[class*="pay" i] *,
+button[name*="pay" i] *,
+.payment-button *,
+.pay-button *,
+.pay-now *,
+.payment-submit *,
+.checkout-button *,
+.checkout-submit * {
+  color: #FFFFFF !important;
+  fill: #FFFFFF !important;
+}
