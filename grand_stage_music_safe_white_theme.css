@@ -1,0 +1,60 @@
+/*
+  GRAND STAGE ENTERTAINMENT — MUSIC-SAFE WHITE PORTAL THEME
+  Keeps the portal white with blue branding while leaving all links,
+  buttons, tabs, tables, forms, and Music Database controls untouched.
+*/
+
+:root {
+  --gse-white: #FFFFFF;
+  --gse-navy: #061A40;
+  --gse-blue: #006BFF;
+  --gse-royal: #0B2D6B;
+  --gse-cyan: #00CFFF;
+  --gse-text: #17345C;
+}
+
+/* White page canvas only */
+html,
+body {
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  color: var(--gse-text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Brand header regions only; no generic header or navigation selectors */
+.portal-header,
+.site-header {
+  background: linear-gradient(110deg, #FFFFFF 0%, #A9C5E9 14%, #1678FF 38%, #00CFFF 52%, #0878F4 68%, #0B2D6B 86%, #04122E 100%);
+  color: #FFFFFF;
+  border: 1px solid #E4F0FF;
+  box-shadow: 0 2px 7px rgba(0, 107, 255, 0.18);
+}
+
+/* Footer branding only */
+.portal-footer,
+.site-footer {
+  background: #061A40;
+  color: #FFFFFF;
+}
+
+/* Readable text without changing controls or clickable elements */
+body h1,
+body h2,
+body h3,
+body h4,
+body h5,
+body h6 {
+  color: #061A40;
+}
+
+body p,
+body li {
+  color: #17345C;
+}
+
+/*
+  Intentionally do not style a, button, .btn, input, select, textarea,
+  table, .active, .selected, tabs, cards, panels, dialogs, or sections.
+  DJ Event Planner retains control of interactive Music Database UI.
+*/
