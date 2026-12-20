@@ -1,111 +1,27 @@
-/* GRAND STAGE ENTERTAINMENT — SAFE CLIENT PORTAL CHROME THEME
-   Based on the original chrome palette.
-   Compatibility version: deliberately avoids styling links, buttons,
-   role=button elements, icon controls, overlays, pointer events, or
-   layout/display properties that could interfere with portal scripts.
+/*
+  GRAND STAGE ENTERTAINMENT — MINIMAL SAFE PORTAL CSS
+  Diagnostic baseline for the client portal Music Manager.
+  Deliberately avoids styling controls, links, tabs, forms, tables,
+  panels, icons, overlays, or any Music Manager elements.
 */
-:root {
-  --gs-navy: #061A40;
-  --gs-deep-navy: #04122E;
-  --gs-royal: #0B2D6B;
-  --gs-blue: #006BFF;
-  --gs-cyan: #00CFFF;
-  --gs-silver: #C8D2E0;
-  --gs-silver-dark: #8798B0;
-  --gs-pale: #F2F6FC;
-  --gs-white: #FFFFFF;
-  --gs-text: #102A52;
-  --gs-border: #B8C9DF;
-}
 
-/* Page colors only; preserve the portal's native layout and behavior. */
-html, body {
-  color: var(--gs-text);
-  background: linear-gradient(135deg, #E8EEF7 0%, #FFFFFF 48%, #DCE6F2 100%);
+body {
+  background-color: #F2F6FC !important;
+  color: #496987 !important;
   font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Decorative chrome on static page regions. */
-header, #header, .header, .portal-header, .site-header,
-footer, #footer, .footer, .portal-footer, .site-footer {
-  color: var(--gs-white);
-  background: linear-gradient(105deg, var(--gs-deep-navy) 0%, var(--gs-navy) 24%, var(--gs-royal) 48%, var(--gs-blue) 74%, var(--gs-cyan) 100%);
-  border-color: var(--gs-silver-dark);
-  box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 3px 12px rgba(0,40,110,.16);
+/* Brand header/footer only when these exact portal classes exist. */
+.portal-header,
+.site-header {
+  background: linear-gradient(110deg, #061A40 0%, #0B2D6B 58%, #006BFF 100%) !important;
+  color: #FFFFFF !important;
 }
 
-/* Keep text legible in the decorative header/footer without changing links. */
-header, #header, .header, .portal-header, .site-header,
-footer, #footer, .footer, .portal-footer, .site-footer {
-  text-shadow: 0 1px 2px rgba(0,18,55,.35);
+.portal-footer,
+.site-footer {
+  background-color: #061A40 !important;
+  color: #FFFFFF !important;
 }
 
-/* Content panels and static section surfaces. */
-.panel, .card, .well, .portlet, .widget, .content-box, .portal-panel {
-  color: var(--gs-text);
-  background: linear-gradient(145deg, #FFFFFF 0%, #F7F9FD 68%, #EDF2F9 100%);
-  border: 1px solid var(--gs-border);
-  border-radius: 9px;
-  box-shadow: 0 5px 18px rgba(4,24,61,.12);
-}
-
-/* Section title surfaces only. No global heading styling. */
-.panel-heading, .card-header, .section-header, .portlet-header, .widget-title {
-  color: var(--gs-white);
-  background: linear-gradient(108deg, var(--gs-deep-navy) 0%, var(--gs-navy) 18%, var(--gs-royal) 35%, var(--gs-blue) 48%, var(--gs-cyan) 53%, var(--gs-blue) 68%, var(--gs-royal) 84%, var(--gs-deep-navy) 100%);
-  border: 1px solid #D6E5F7;
-  border-radius: 7px;
-  text-shadow: 0 1px 3px rgba(0,18,55,.7);
-  box-shadow: inset 0 1px 3px rgba(255,255,255,.45), 0 0 8px rgba(0,107,255,.2);
-}
-
-/* Form controls retain native interaction and focus behavior. */
-input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="hidden"]),
-select, textarea {
-  color: var(--gs-text);
-  background: #FFFFFF;
-  border: 1px solid #9FB7D7;
-  border-radius: 6px;
-}
-
-input:focus, select:focus, textarea:focus {
-  outline: 2px solid var(--gs-cyan);
-  outline-offset: 1px;
-  border-color: var(--gs-blue);
-}
-
-/* Table appearance without changing display, overflow, or click behavior. */
-table {
-  border: 1px solid var(--gs-border);
-  border-collapse: separate;
-  border-spacing: 0;
-  background: #FFFFFF;
-}
-
-thead th, table thead td, th {
-  color: var(--gs-white);
-  background: linear-gradient(110deg, var(--gs-deep-navy), var(--gs-blue) 52%, var(--gs-royal));
-  border-color: #AFC4DF;
-}
-
-tbody td, table td {
-  color: var(--gs-text);
-  border-color: #D8E2EF;
-}
-
-tbody tr:nth-child(even) td {
-  background-color: #F2F6FC;
-}
-
-/* Chrome separators. */
-hr, .divider, .separator {
-  border: 0;
-  height: 2px;
-  background: linear-gradient(90deg, var(--gs-deep-navy) 0%, var(--gs-silver-dark) 22%, #FFFFFF 40%, var(--gs-cyan) 50%, #FFFFFF 60%, var(--gs-silver-dark) 78%, var(--gs-deep-navy) 100%);
-}
-
-/* Preserve keyboard focus visibility. */
-:focus-visible {
-  outline: 2px solid var(--gs-cyan);
-  outline-offset: 2px;
-}
+/* Intentionally no button, anchor, input, tab, table, or widget rules. */
