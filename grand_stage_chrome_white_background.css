@@ -1,0 +1,157 @@
+/*
+  GRAND STAGE ENTERTAINMENT — CHROME STYLE / WHITE BACKGROUND
+  Glossy royal-blue and cyan chrome accents with a clean white portal canvas.
+*/
+
+:root {
+  --gse-white: #FFFFFF;
+  --gse-navy: #061A40;
+  --gse-blue: #006BFF;
+  --gse-royal: #0B2D6B;
+  --gse-cyan: #00CFFF;
+  --gse-silver: #E4F0FF;
+  --gse-text: #17345C;
+}
+
+/* Clean white portal background */
+html,
+body,
+#page,
+#content,
+#main,
+.container,
+.client-portal,
+.portal-content,
+.page-content {
+  background: var(--gse-white) !important;
+  background-color: var(--gse-white) !important;
+  color: var(--gse-text);
+}
+
+/* Chrome-style headers and section bars */
+header,
+.navbar,
+.portal-header,
+.page-header,
+.panel-heading,
+.card-header,
+.section-header {
+  background: linear-gradient(
+    110deg,
+    #FFFFFF 0%,
+    #A9C5E9 14%,
+    #1678FF 38%,
+    #00CFFF 52%,
+    #0878F4 68%,
+    #0B2D6B 86%,
+    #04122E 100%
+  ) !important;
+  color: #FFFFFF !important;
+  border: 1px solid #E4F0FF !important;
+  box-shadow: 0 2px 7px rgba(0, 107, 255, 0.24);
+}
+
+/* Chrome-like cards and panels */
+.card,
+.panel,
+.well,
+.modal-content,
+.widget,
+.portal-box {
+  background-color: #FFFFFF !important;
+  border: 1px solid #B8CBE0 !important;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(6, 26, 64, 0.10);
+}
+
+/* Headings and readable body copy */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--gse-navy) !important;
+  text-shadow: 0 1px 0 #FFFFFF;
+}
+
+p, li, label, td, th {
+  color: var(--gse-text);
+}
+
+/* Links */
+a {
+  color: var(--gse-blue) !important;
+}
+a:hover {
+  color: var(--gse-cyan) !important;
+}
+
+/* Glossy chrome buttons */
+button,
+.btn,
+input[type="button"],
+input[type="submit"],
+.button {
+  background: linear-gradient(
+    180deg,
+    #FFFFFF 0%,
+    #A9C5E9 10%,
+    #1678FF 38%,
+    #0878F4 65%,
+    #0B2D6B 100%
+  ) !important;
+  color: #FFFFFF !important;
+  border: 1px solid #E4F0FF !important;
+  border-radius: 6px;
+  text-shadow: 0 1px 2px rgba(4, 18, 46, 0.65);
+  box-shadow: 0 2px 5px rgba(0, 107, 255, 0.28);
+}
+
+button:hover,
+.btn:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+.button:hover {
+  background: linear-gradient(180deg, #00CFFF 0%, #006BFF 55%, #0B2D6B 100%) !important;
+  box-shadow: 0 0 9px rgba(0, 107, 255, 0.55);
+}
+
+/* Form controls remain white */
+input,
+select,
+textarea {
+  background: #FFFFFF !important;
+  color: var(--gse-text) !important;
+  border: 1px solid #B8CBE0 !important;
+  border-radius: 4px;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--gse-blue) !important;
+  outline: 1px solid rgba(0, 107, 255, 0.18);
+}
+
+/* Tables and separators */
+table,
+th,
+td,
+hr {
+  border-color: #DCE6F2 !important;
+}
+
+/* Active navigation and selected states */
+.active,
+.active > a,
+.nav .active a,
+.nav-tabs .active a,
+.selected {
+  color: #FFFFFF !important;
+  background: linear-gradient(180deg, #1678FF 0%, #0B2D6B 100%) !important;
+  border-color: #00CFFF !important;
+}
+
+/* Keep portal content areas white */
+main,
+article,
+section,
+.tab-content,
+.dropdown-menu {
+  background-color: #FFFFFF;
+}
