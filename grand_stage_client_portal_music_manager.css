@@ -1,0 +1,359 @@
+/* =====================================================================
+   GRAND STAGE ENTERTAINMENT
+   CLIENT PORTAL + MUSIC MANAGER COMPATIBILITY THEME
+   Chrome blue / silver styling with conservative, non-blocking layout.
+
+   This stylesheet styles the portal and common Music Manager surfaces.
+   It deliberately does NOT hide, disable, reposition, or intercept controls.
+   CSS cannot repair a broken Music Manager link, script, permission, or login.
+   ===================================================================== */
+
+:root {
+  --gs-navy: #061A40;
+  --gs-deep: #04122E;
+  --gs-royal: #0B2D6B;
+  --gs-blue: #006BFF;
+  --gs-cyan: #00CFFF;
+  --gs-silver: #C8D2E0;
+  --gs-silver-dark: #8798B0;
+  --gs-pale: #F2F6FC;
+  --gs-white: #FFFFFF;
+  --gs-text: #102A52;
+  --gs-border: #B8C9DF;
+}
+
+/* Page canvas */
+html, body {
+  min-height: 100%;
+  color: var(--gs-text) !important;
+  background: linear-gradient(135deg, #E8EEF7 0%, #FFFFFF 48%, #DCE6F2 100%) !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+/* Common portal header/navigation */
+header, #header, .header, .navbar, .navbar-inner,
+.top-nav, .top-navigation, .portal-header, .site-header {
+  color: var(--gs-white) !important;
+  background: linear-gradient(105deg, #04122E 0%, #061A40 24%, #0B2D6B 48%, #006BFF 74%, #00CFFF 100%) !important;
+  border-color: var(--gs-silver-dark) !important;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.55), 0 3px 12px rgba(0,40,110,.22) !important;
+}
+
+header *, #header *, .header *, .navbar *, .navbar-inner *,
+.top-nav *, .top-navigation *, .portal-header *, .site-header * {
+  color: #FFFFFF !important;
+}
+
+header a, #header a, .header a, .navbar a, .top-nav a,
+.top-navigation a, .portal-header a, .site-header a {
+  text-decoration: none;
+}
+
+/* Portal navigation tabs: silver inactive, glossy blue active */
+.nav-tabs, .tabs, .tab-navigation, .portal-tabs {
+  border-bottom: 2px solid #8798B0 !important;
+}
+
+.nav-tabs > li > a, .tabs > li > a, .tabs a,
+.tab-navigation a, .portal-tabs a, [role="tab"] {
+  color: #0B2D6B !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #E8EDF5 35%, #B8C5D6 50%, #FFFFFF 56%, #DDE6F1 100%) !important;
+  border: 1px solid #AABCD2 !important;
+  border-radius: 7px 7px 0 0 !important;
+  box-shadow: inset 0 1px 3px #FFFFFF, 0 2px 4px rgba(4,24,61,.12) !important;
+}
+
+.nav-tabs > li.active > a, .nav-tabs > li.active > a:hover,
+.tabs > li.active > a, .tabs .active > a, .tab-navigation .active a,
+.portal-tabs .active a, [role="tab"][aria-selected="true"] {
+  color: #FFFFFF !important;
+  background: linear-gradient(180deg, #EAF5FF 0%, #8DBBFF 5%, #006BFF 29%, #00CFFF 49%, #0878F4 58%, #0B2D6B 86%, #061A40 100%) !important;
+  border: 1px solid #E7F2FF !important;
+  text-shadow: 0 1px 3px rgba(0,18,55,.8) !important;
+  box-shadow: inset 0 2px 4px rgba(255,255,255,.72), 0 0 11px rgba(0,107,255,.45) !important;
+}
+
+/* Headings and section bars */
+h1, h2, h3, h4, .panel-heading, .card-header,
+.section-header, .portlet-header, .widget-title {
+  color: #FFFFFF !important;
+  background: linear-gradient(105deg, #061A40 0%, #0B2D6B 22%, #006BFF 46%, #00CFFF 52%, #006BFF 72%, #0B2D6B 100%) !important;
+  border: 1px solid #DCE8F7 !important;
+  border-radius: 7px !important;
+  text-shadow: 0 1px 3px rgba(0,18,55,.8) !important;
+  box-shadow: inset 0 2px 3px rgba(255,255,255,.65), inset 0 -2px 3px rgba(0,0,0,.22), 0 0 10px rgba(0,107,255,.28) !important;
+}
+
+/* White content cards, lists and planning panels */
+.panel, .card, .well, .portlet, .widget, .content-box,
+.portal-panel, .panel-body, .card-body, .portlet-content,
+.widget-content, .tab-content, .list-group, .list-group-item {
+  color: #102A52 !important;
+  background: linear-gradient(145deg, #FFFFFF 0%, #F7F9FD 68%, #EAF0F8 100%) !important;
+  border-color: #B8C9DF !important;
+}
+
+.panel-body, .card-body, .portlet-content, .widget-content,
+.tab-content, .list-group-item {
+  box-shadow: none;
+}
+
+/* Text inside content surfaces: readable navy */
+.panel, .card, .well, .portlet, .widget, .content-box,
+.portal-panel, .panel-body, .card-body, .portlet-content,
+.widget-content, .tab-content, .list-group-item {
+  color: #102A52 !important;
+}
+
+/* Reapply white text to blue headings nested in cards */
+.panel-heading, .panel-heading *, .card-header, .card-header *,
+.section-header, .section-header *, .portlet-header, .portlet-header *,
+.widget-title, .widget-title * {
+  color: #FFFFFF !important;
+}
+
+/* Inputs remain light with dark readable text */
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="hidden"]),
+select, textarea {
+  color: #102A52 !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #F5F8FC 68%, #E8EEF7 100%) !important;
+  border: 1px solid #9FB7D7 !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,.06), 0 1px 2px rgba(0,107,255,.08) !important;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #00CFFF !important;
+  outline-offset: 1px;
+  border-color: #006BFF !important;
+  box-shadow: 0 0 5px #00CFFF, 0 0 12px rgba(0,107,255,.3) !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #607795 !important;
+  opacity: 1 !important;
+}
+
+label, .control-label, .form-label, .form-group label {
+  color: #0B2D6B !important;
+  font-weight: 600;
+}
+
+/* Main action buttons: matching Instant Quote chrome blue */
+button, input[type="submit"], input[type="button"], input[type="reset"],
+.button, .btn, .btn-primary, a.button, a.btn, [role="button"] {
+  color: #FFFFFF !important;
+  background: linear-gradient(180deg, #FFFFFF 0%, #A9C5E9 5%, #1678FF 24%, #00CFFF 48%, #0878F4 57%, #0B2D6B 85%, #04122E 100%) !important;
+  border: 1px solid #E4F0FF !important;
+  border-radius: 7px !important;
+  font-weight: 700 !important;
+  text-shadow: 0 1px 3px rgba(0,18,55,.85) !important;
+  box-shadow: inset 0 2px 3px rgba(255,255,255,.82), inset 0 -2px 3px rgba(0,0,0,.25), 0 0 10px rgba(0,107,255,.38), 0 3px 7px rgba(4,24,61,.2) !important;
+  cursor: pointer;
+}
+
+button:hover, input[type="submit"]:hover, input[type="button"]:hover,
+.button:hover, .btn:hover, .btn-primary:hover, a.button:hover, a.btn:hover {
+  color: #FFFFFF !important;
+  filter: brightness(1.12);
+  box-shadow: inset 0 2px 4px rgba(255,255,255,.9), 0 0 15px rgba(0,207,255,.55) !important;
+}
+
+/* MUSIC MANAGER COMPATIBILITY
+   Keep song search, playlist, artist lists and request panels from being
+   squeezed by the portal theme. No forced display:none/display:block,
+   no pointer-event changes, and no fixed heights. */
+.music-manager, #music-manager, .musicManager, #musicManager,
+.music-database, #music-database, .music-database-container,
+.music-request, .music-requests, .song-list, .song-search,
+.artist-list, .music-library, .music-library-container,
+.request-list, .request-manager, .playlist, .playlist-container,
+[class*="music-manager"], [id*="music-manager"],
+[class*="musicManager"], [id*="musicManager"] {
+  color: #102A52 !important;
+  background: #FFFFFF !important;
+  border-color: #B8C9DF !important;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Music manager inner text and table rows stay dark on light surfaces */
+.music-manager p, .music-manager span, .music-manager label,
+.music-manager td, .music-manager li,
+#music-manager p, #music-manager span, #music-manager label,
+#music-manager td, #music-manager li,
+.musicManager p, .musicManager span, .musicManager label,
+.musicManager td, .musicManager li,
+#musicManager p, #musicManager span, #musicManager label,
+#musicManager td, #musicManager li,
+.music-database p, .music-database span, .music-database label,
+.music-database td, .song-list, .artist-list, .request-list {
+  color: #102A52 !important;
+}
+
+/* Song table headings and music section headings */
+.music-manager h1, .music-manager h2, .music-manager h3,
+#music-manager h1, #music-manager h2, #music-manager h3,
+.musicManager h1, .musicManager h2, .musicManager h3,
+#musicManager h1, #musicManager h2, #musicManager h3,
+.music-database h1, .music-database h2, .music-database h3 {
+  color: #FFFFFF !important;
+  background: linear-gradient(105deg, #061A40, #006BFF 46%, #00CFFF 52%, #0B2D6B) !important;
+  border: 1px solid #DCE8F7 !important;
+  text-shadow: 0 1px 3px rgba(0,18,55,.8) !important;
+}
+
+/* Music Manager search boxes and selectors */
+.music-manager input, .music-manager select, .music-manager textarea,
+#music-manager input, #music-manager select, #music-manager textarea,
+.musicManager input, .musicManager select, .musicManager textarea,
+#musicManager input, #musicManager select, #musicManager textarea,
+.music-database input, .music-database select, .music-database textarea {
+  color: #102A52 !important;
+  background: #FFFFFF !important;
+  border: 1px solid #9FB7D7 !important;
+}
+
+/* Music list/table headers */
+.music-manager th, #music-manager th, .musicManager th, #musicManager th,
+.music-database th, .song-list th, .request-list th {
+  color: #FFFFFF !important;
+  background: linear-gradient(105deg, #061A40, #006BFF 46%, #00CFFF 52%, #0B2D6B) !important;
+  border-color: #B8C9DF !important;
+}
+
+/* Keep embedded Music Manager/tool frames in normal document flow.
+   Do not set a height: the embedded app controls its own content height. */
+iframe {
+  max-width: 100%;
+}
+
+.music-manager iframe, #music-manager iframe,
+.musicManager iframe, #musicManager iframe,
+.music-database iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border: 1px solid #B8C9DF !important;
+  border-radius: 7px !important;
+  background: #FFFFFF !important;
+}
+
+/* Avoid clipping menus, dialogs and expanded song lists */
+.modal, .modal-dialog, .modal-content, .modal-body,
+.ui-dialog, .ui-dialog-content, .dropdown-menu,
+.music-manager, #music-manager, .musicManager, #musicManager {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.modal-content, .ui-dialog, .ui-dialog-content {
+  color: #102A52 !important;
+  background: #FFFFFF !important;
+  border: 2px solid #C8D2E0 !important;
+  border-radius: 9px !important;
+  box-shadow: 0 0 0 1px #FFFFFF, 0 0 16px rgba(0,107,255,.28) !important;
+}
+
+.modal-header, .ui-dialog-titlebar {
+  color: #FFFFFF !important;
+  background: linear-gradient(105deg, #061A40, #006BFF 46%, #00CFFF 52%, #0B2D6B) !important;
+  border-bottom: 2px solid #C8D2E0 !important;
+}
+
+/* Tables: chrome headers, pale body rows */
+table {
+  max-width: 100%;
+  border: 1px solid #B8C9DF !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border-radius: 7px !important;
+  background: #FFFFFF !important;
+}
+
+thead th, thead td, table th, th {
+  color: #FFFFFF !important;
+  background: linear-gradient(105deg, #061A40, #006BFF 46%, #00CFFF 52%, #0B2D6B) !important;
+  border-color: #B8C9DF !important;
+  text-shadow: 0 1px 2px rgba(0,0,0,.35) !important;
+}
+
+tbody td, tbody td * {
+  color: #102A52 !important;
+  border-color: #D8E2EF !important;
+}
+
+tbody tr:nth-child(even) td {
+  background: #F2F6FC !important;
+}
+
+/* Dropdown menus */
+.dropdown-menu {
+  background: linear-gradient(180deg, #FFFFFF, #E8EEF7) !important;
+  border: 1px solid #B8C9DF !important;
+  box-shadow: 0 5px 14px rgba(4,24,61,.18) !important;
+}
+
+.dropdown-menu li a, .dropdown-menu li a * {
+  color: #0B2D6B !important;
+  background: transparent !important;
+}
+
+.dropdown-menu li a:hover, .dropdown-menu li a:hover * {
+  color: #FFFFFF !important;
+  background: linear-gradient(100deg, #061A40, #006BFF, #00CFFF) !important;
+}
+
+/* Links and helper text on light pages */
+main a, #main a, #content a, .main-content a,
+.content-area a, .portal-content a, .page-content a,
+.panel-body a, .card-body a, .tab-content a {
+  color: #006BFF !important;
+}
+
+.text-muted, .help-block, small, .small {
+  color: #536B8B !important;
+}
+
+/* Footer */
+footer, #footer, .footer, .portal-footer, .site-footer {
+  color: #FFFFFF !important;
+  background: linear-gradient(105deg, #04122E, #061A40 45%, #0B2D6B 100%) !important;
+  border-top: 2px solid #C8D2E0 !important;
+}
+
+footer *, #footer *, .footer *, .portal-footer *, .site-footer * {
+  color: #FFFFFF !important;
+}
+
+/* Silver chrome divider */
+hr, .divider, .separator {
+  height: 2px !important;
+  border: 0 !important;
+  background: linear-gradient(90deg, #061A40, #8798B0, #FFFFFF, #00CFFF, #FFFFFF, #8798B0, #061A40) !important;
+}
+
+/* Responsive safety */
+@media (max-width: 640px) {
+  .container, .container-fluid, .main-content, .portal-content,
+  .music-manager, #music-manager, .musicManager, #musicManager {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .nav-tabs > li > a, .tabs a, .portal-tabs a {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+}
+
+/* Keyboard focus remains visible */
+:focus-visible {
+  outline: 2px solid #00CFFF !important;
+  outline-offset: 2px;
+}
