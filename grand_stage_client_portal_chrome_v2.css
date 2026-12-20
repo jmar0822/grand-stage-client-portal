@@ -1,27 +1,13 @@
 /*
-  GRAND STAGE ENTERTAINMENT — MINIMAL SAFE PORTAL CSS
-  Diagnostic baseline for the client portal Music Manager.
-  Deliberately avoids styling controls, links, tabs, forms, tables,
-  panels, icons, overlays, or any Music Manager elements.
+  GRAND STAGE ENTERTAINMENT — WHITE PORTAL BASE
+  Minimal compatibility test: only the page canvas and inherited text color.
+  No header, footer, navigation, button, link, form, panel, or widget rules.
 */
 
+html,
 body {
-  background-color: #F2F6FC !important;
-  color: #496987 !important;
+  background: #FFFFFF !important;
+  background-color: #FFFFFF !important;
+  color: #7894B2 !important;
   font-family: Arial, Helvetica, sans-serif;
 }
-
-/* Brand header/footer only when these exact portal classes exist. */
-.portal-header,
-.site-header {
-  background: linear-gradient(110deg, #061A40 0%, #0B2D6B 58%, #006BFF 100%) !important;
-  color: #FFFFFF !important;
-}
-
-.portal-footer,
-.site-footer {
-  background-color: #061A40 !important;
-  color: #FFFFFF !important;
-}
-
-/* Intentionally no button, anchor, input, tab, table, or widget rules. */
