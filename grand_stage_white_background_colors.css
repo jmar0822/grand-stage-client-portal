@@ -1,0 +1,82 @@
+/* GRAND STAGE ENTERTAINMENT
+   White Background – Original Brand Colors
+*/
+
+html,
+body,
+#page,
+#content,
+.container,
+.client-portal {
+    background-color: #FFFFFF !important;
+}
+
+/* Main text */
+body,
+p,
+span,
+label,
+li,
+td,
+th {
+    color: #17345C;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #061A40 !important;
+}
+
+/* Links */
+a {
+    color: #006BFF !important;
+}
+
+/* Buttons */
+button,
+.btn,
+input[type="submit"],
+input[type="button"] {
+    background-color: #0B2D6B !important;
+    color: #FFFFFF !important;
+    border-color: #006BFF !important;
+}
+
+/* Button hover */
+button:hover,
+.btn:hover,
+input[type="submit"]:hover {
+    background-color: #006BFF !important;
+    color: #FFFFFF !important;
+}
+
+/* Borders and dividers */
+hr,
+table,
+td,
+th,
+.card,
+.panel {
+    border-color: #DCE6F2 !important;
+}
+
+/* Input fields */
+input,
+select,
+textarea {
+    background-color: #FFFFFF !important;
+    color: #17345C !important;
+    border: 1px solid #B8CBE0 !important;
+}
+
+/* Highlight accents */
+.badge,
+.label-primary {
+    background-color: #006BFF !important;
+    color: #FFFFFF !important;
+}
