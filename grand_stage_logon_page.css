@@ -1,70 +1,154 @@
 /* Grand Stage Entertainment — DJ Event Planner Log On Page
-   Chrome-blue brand styling. Appearance only; does not change login functionality. */
+   Styled to coordinate with the Client Portal and Instant Quote pages.
+   Keeps the existing DJEP logo and login form; does not alter login behavior. */
 :root {
-  color-scheme: light;
   --gse-navy: #061A40;
   --gse-deep: #04122E;
-  --gse-blue: #006BFF;
   --gse-royal: #0B2D6B;
+  --gse-blue: #006BFF;
+  --gse-bright: #1678FF;
   --gse-cyan: #00CFFF;
   --gse-chrome: #C8D2E0;
   --gse-silver: #8798B0;
   --gse-white: #FFFFFF;
   --gse-pale: #F2F6FC;
 }
-html, body {
+html {
   min-height: 100%;
-  background: radial-gradient(ellipse at top, #123D7C 0%, var(--gse-navy) 48%, var(--gse-deep) 100%) !important;
-  color: var(--gse-white) !important;
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--gse-deep) !important;
 }
-body { padding: 24px 12px; }
-form, fieldset, .login, .loginForm, #login, #loginForm, .clientLogin, .client-login {
-  color: var(--gse-navy);
-}
-form, .login, .loginForm, #login, #loginForm, .clientLogin, .client-login {
-  background: linear-gradient(145deg, #FFFFFF 0%, #F2F6FC 100%) !important;
-  border: 1px solid var(--gse-chrome) !important;
-  border-radius: 16px !important;
-  box-shadow: 0 12px 34px rgba(0, 0, 0, .35), 0 0 18px rgba(0, 107, 255, .20) !important;
-  padding: 24px !important;
-}
-h1, h2, h3, legend {
-  color: var(--gse-white) !important;
-  text-shadow: 0 2px 8px rgba(0,0,0,.35);
-}
-label, .label, td, th, p, .instructions {
-  color: var(--gse-navy);
-}
-input[type="text"], input[type="email"], input[type="password"], input[type="tel"], select, textarea {
+body {
+  min-height: 100vh;
+  margin: 0 !important;
+  padding: 34px 16px 50px !important;
   box-sizing: border-box;
-  width: 100%;
-  min-height: 44px;
-  padding: 10px 12px;
-  color: var(--gse-navy) !important;
-  background: var(--gse-pale) !important;
-  border: 1px solid var(--gse-silver) !important;
-  border-radius: 8px !important;
+  text-align: center;
+  color: var(--gse-white) !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  background:
+    radial-gradient(ellipse at 50% 18%, rgba(22,120,255,.42) 0%, rgba(11,45,107,.18) 34%, transparent 65%),
+    linear-gradient(135deg, #04122E 0%, #0B2D6B 48%, #061A40 100%) !important;
+  background-attachment: fixed !important;
 }
-input:focus, select:focus, textarea:focus {
+/* Existing Grand Stage logo: retain the artwork and give it a subtle blue/chrome glow. */
+body img {
+  max-width: min(390px, 82vw) !important;
+  height: auto !important;
+  filter: drop-shadow(0 0 9px rgba(0,107,255,.42)) drop-shadow(0 0 18px rgba(0,207,255,.18));
+}
+body > img {
+  display: block;
+  margin: 8px auto 34px !important;
+}
+/* Logon card: target the table that actually contains the password field. */
+table:has(input[type="password"]),
+form:has(input[type="password"]):not(:has(table)) {
+  width: min(420px, calc(100vw - 32px)) !important;
+  margin: 24px auto !important;
+  padding: 0 !important;
+  color: var(--gse-navy) !important;
+  background: linear-gradient(145deg, #FFFFFF 0%, var(--gse-pale) 100%) !important;
+  border: 1px solid var(--gse-chrome) !important;
+  border-radius: 13px !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  overflow: hidden;
+  box-shadow: 0 12px 34px rgba(0,0,0,.34), 0 0 22px rgba(0,107,255,.22) !important;
+}
+/* Glossy blue title strip, matching the portal section headers and quote heading. */
+table:has(input[type="password"]) tr:first-child td,
+table:has(input[type="password"]) tr:first-child th {
+  color: var(--gse-white) !important;
+  background: linear-gradient(105deg, #061A40 0%, #0B2D6B 24%, #006BFF 53%, #00AFFF 62%, #0B2D6B 100%) !important;
+  border-top: 2px solid #F4F8FF !important;
+  border-bottom: 1px solid var(--gse-silver) !important;
+  text-align: left !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  padding: 12px 16px !important;
+  text-shadow: 0 1px 4px rgba(0,0,0,.45);
+  box-shadow: 0 0 14px rgba(0,107,255,.30);
+}
+table:has(input[type="password"]) td,
+table:has(input[type="password"]) th {
+  color: var(--gse-navy) !important;
+  background-color: transparent;
+  padding: 10px 13px;
+  vertical-align: middle;
+}
+table:has(input[type="password"]) td:first-child {
+  text-align: left;
+  font-weight: 600;
+  white-space: nowrap;
+}
+/* A larger, cleaner login area. */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  max-width: 235px !important;
+  min-height: 40px !important;
+  padding: 8px 11px !important;
+  color: var(--gse-navy) !important;
+  background: #FFFFFF !important;
+  border: 1px solid #AFC3E2 !important;
+  border-radius: 7px !important;
+  box-shadow: inset 0 1px 2px rgba(6,26,64,.06);
+}
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
   outline: 2px solid var(--gse-cyan) !important;
-  outline-offset: 2px;
+  outline-offset: 1px;
   border-color: var(--gse-blue) !important;
 }
-input[type="submit"], input[type="button"], button, .button, a.button {
+input[type="submit"],
+input[type="button"],
+button,
+.button,
+a.button {
   color: var(--gse-white) !important;
-  background: linear-gradient(135deg, #1678FF 0%, #006BFF 45%, #0B2D6B 100%) !important;
+  background: linear-gradient(135deg, #1678FF 0%, #006BFF 48%, #0B2D6B 100%) !important;
   border: 1px solid #E4F0FF !important;
-  border-radius: 9px !important;
-  padding: 11px 22px !important;
+  border-radius: 8px !important;
+  padding: 10px 22px !important;
+  min-height: 38px;
+  font-family: Arial, Helvetica, sans-serif !important;
   font-weight: 700 !important;
   text-decoration: none !important;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(0,107,255,.32);
+  box-shadow: 0 4px 14px rgba(0,107,255,.32), inset 0 1px 0 rgba(255,255,255,.28);
 }
-input[type="submit"]:hover, input[type="button"]:hover, button:hover, .button:hover, a.button:hover {
+input[type="submit"]:hover,
+input[type="button"]:hover,
+button:hover,
+.button:hover,
+a.button:hover {
   background: linear-gradient(135deg, #00CFFF 0%, #1678FF 55%, #0B2D6B 100%) !important;
-  box-shadow: 0 0 18px rgba(0,207,255,.45);
+  box-shadow: 0 0 18px rgba(0,207,255,.48);
 }
-a { color: var(--gse-cyan); }
-hr { border: 0; border-top: 1px solid var(--gse-chrome); }
+table:has(input[type="password"]) a {
+  color: #075ACB !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+table:has(input[type="password"]) a:hover {
+  color: #00A9E8 !important;
+  text-decoration: underline;
+}
+table:has(input[type="password"]) label,
+table:has(input[type="password"]) p,
+table:has(input[type="password"]) span {
+  color: var(--gse-navy) !important;
+}
+hr {
+  border: 0;
+  border-top: 1px solid var(--gse-chrome);
+}
+@media (max-width: 520px) {
+  body { padding: 24px 12px 36px !important; }
+  body img { max-width: min(310px, 78vw) !important; }
+  table:has(input[type="password"]) td { padding: 9px 10px; }
+  input[type="text"], input[type="email"], input[type="password"] { max-width: 100% !important; }
+}
